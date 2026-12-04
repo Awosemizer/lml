@@ -1,8 +1,8 @@
 {
-  "version": "1.9.4",
-  "nativeBuild": 28,
-  "url": "https://awosemizer.github.io/lml/ota/lml-bundle-1.9.4.zip",
-  "sha256": "c2eea08022ba5032319077d54755629dc42561bd94224d88a4b6cc5b706579c0",
-  "size": 3595134,
-  "date": "2026-11-26T19:20:11.554Z"
+  "version": "1.9.5",
+  "nativeBuild": 29,
+  "url": "https://awosemizer.github.io/lml/ota/lml-bundle-1.9.5.zip",
+  "sha256": "47dc31575a61583939c0a720107ccabcfc9fe819b8acac53447afd2e038330bc",
+  "size": 3204904,
+  "date": "2026-12-04T05:59:02.194Z"
 }
