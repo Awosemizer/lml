@@ -1,9 +1,9 @@
 {
-  "versionName": "1.9.5",
-  "versionCode": 29,
-  "apkUrl": "https://github.com/Awosemizer/lml/releases/download/v1.9.5/lml-v1.9.5.apk",
-  "sha256": "edda7dd970c0a3a84c8bad1e0cffe200a7bf25db909c9865ce3cf4ab4011ee14",
-  "size": 8228372,
+  "versionName": "1.9.6",
+  "versionCode": 30,
+  "apkUrl": "https://github.com/Awosemizer/lml/releases/download/v1.9.6/lml-v1.9.6.apk",
+  "sha256": "fcca189a72b421ccfc6b9099d539a3f512a622fd6812ff8431c50e3426077e79",
+  "size": 9376776,
   "notes": "",
-  "date": "2026-12-04T05:59:05.152Z"
+  "date": "2026-12-04T19:23:30.278Z"
 }
